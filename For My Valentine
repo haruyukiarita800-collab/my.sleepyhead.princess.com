@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+    content=""width=device-width,
+    initial-scale="1.0" />
+    <Title> Valentines </Title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="tenor-gif-embed" data-postid="18048824544403998187" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/bubu-dudu-seeyall-gif-18048824544403998187">Bubu Dudu Seeyall Sticker</a>from <a href="https://tenor.com/search/bubu+dudu-stickers">Bubu Dudu Stickers</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+        <h1> Noooo....huhuhuhuhu </h1>
+        
+
+<div class="btn">
+		<a href="yes.html">Yes</a>
+		<a href="no6.html">No</a>
+
+</body>
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+    content=""width=device-width,
+    initial-scale="1.0" />
+    <Title> Valentines </Title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="tenor-gif-embed" data-postid="15196931" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/crying-sad-lonely-down-sobbing-gif-15196931">Crying Sad Sticker</a>from <a href="https://tenor.com/search/crying-stickers">Crying Stickers</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+        <h1> This is Genesis's ghost you're talking to </h1>
+        <p>February 14, 2026</p>
+
+        <div class="btn">
+		    <a href="yes.html">Yes</a>
+		    <a href="#" id="move-random">No</a>
+        </div>
+    </div>
+<script sr="./script.js"></script>
+</body>
+function moveRandomEl(elm) {
+    elm.style.position = "absolute";
+    elm.style.top = Math.floor(Math.random() * 90 + 5) + "%";
+    elm.style.top = Math.floor(Math.random() * 90 + 5) + "%";
+}
+
+const moveRandom = document.querySelector("#move-random");
+
+moveRandom.addEventListener("mouseenter", function(e) {
+    moveRandomEl(e.target);
+})
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(197, 195, 228);
+
+}   
+
+.container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+    max-width: 500px;
+    margin: 20px;
+}
+
+.container .tenor-gif-embed {
+    max-width: 200px;
+}
+
+.container .btn {
+    display: flex;
+    gap: 25px;   
+}
+
+.btn a {
+    text-decoration: none;
+    color: black;
+    background-color: azure;
+    padding: 10px 25px;
+    border-radius: 8px;
+    box-shadow: 0.5rem 1rem 3rem hsl(0, 0%, 0%, 0.3);
+}
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+    content=""width=device-width,
+    initial-scale="1.0" />
+    <Title> Valentines </Title>
+</head>
+<body background="tart.gif">
+    <div class="container">
+	<img src="please.gif"</img>
+        <h1 style="text-align:center;">  Will You Be My Valentine? </h1>
+        <p style="text-align:center;"> February 14, 2026</p>
+
+	<div class="btn">
+		<a href="yes.html">Yes</a>
+		<a href="no.html">No</a>
+
+<body bgcolor="pink">
+</body>
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+    content=""width=device-width,
+    initial-scale="1.0" />
+    <Title> Valentines </Title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="tenor-gif-embed" data-postid="5027353090021933804" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/bubu-dudu-kisses-in-love-couple-excited-gif-5027353090021933804">Bubu Dudu Kisses GIF</a>from <a href="https://tenor.com/search/bubu+dudu-gifs">Bubu Dudu GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+        <h1> Yeheeyyy!!! 
+            I Love You So Much Baby</h1>
+    </div>
+
+</body>
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+    <style>
+        body{
+            background-image: url(https://userstyles.org/styles/258915);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+    </style>
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+    content=""width=device-width,
+    initial-scale="1.0" />
+    <Title> Valentines </Title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="tenor-gif-embed" data-postid="13168878375741792886" data-share-method="host" data-aspect-ratio="1.00671" data-width="100%"><a href="https://tenor.com/view/bubu-dudu-bubu-dudu-bear-panda-gif-13168878375741792886">Bubu Dudu Sticker</a>from <a href="https://tenor.com/search/bubu-stickers">Bubu Stickers</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+        <h1> Will You Be My Valentine? </h1>
+        <p>February 14, 2026</p>
+
+<div class="btn">
+		<a href="yes.html">Yes</a>
+		<a href="no1.html">No</a>
+</div>
+</body>
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+    content=""width=device-width,
+    initial-scale="1.0" />
+    <Title> Valentines </Title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="tenor-gif-embed" data-postid="7071510800952030410" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/bubu-dudu-sseeyall-gif-7071510800952030410">Bubu Dudu Sseeyall Sticker</a>from <a href="https://tenor.com/search/bubu+dudu-stickers">Bubu Dudu Stickers</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+        <h1> Will give you lots of hugs and kisses </h1>
+        
+<div class="btn">
+		<a href="yes.html">Yes</a>
+		<a href="no2.html">No</a>
+</div>
+</body>
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+    content=""width=device-width,
+    initial-scale="1.0" />
+    <Title> Valentines </Title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="tenor-gif-embed" data-postid="12679825280514042677" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/bubu-dudu-sseeyall-gif-12679825280514042677">Bubu Dudu Sseeyall Sticker</a>from <a href="https://tenor.com/search/bubu+dudu-stickers">Bubu Dudu Stickers</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+        <h1> Will give you lots of Icecream and Mango </h1>
+        
+<div class="btn">
+		<a href="yes.html">Yes</a>
+		<a href="no3.html">No</a>
+
+</body>
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+    content=""width=device-width,
+    initial-scale="1.0" />
+    <Title> Valentines </Title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="tenor-gif-embed" data-postid="4677501581695827948" data-share-method="host" data-aspect-ratio="1.25" data-width="100%"><a href="https://tenor.com/view/bubu-dudu-date-bubu-dudu-fries-bubu-dudu-mcdo-bubu-dudu-jollibee-bubu-dudu-crave-gif-4677501581695827948">Bubu Dudu Date Bubu Dudu Fries Sticker</a>from <a href="https://tenor.com/search/bubu+dudu+date-stickers">Bubu Dudu Date Stickers</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+        <h1> Will give you lots of Fries also </h1>
+        
+<div class="btn">
+		<a href="yes.html">Yes</a>
+		<a href="no4.html">No</a>
+
+</body>
+<!DOCTYPE html>
+<html lang="en"></html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+    content=""width=device-width,
+    initial-scale="1.0" />
+    <Title> Valentines </Title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="tenor-gif-embed" data-postid="17506187133072395568" data-share-method="host" data-aspect-ratio="0.92" data-width="100%"><a href="https://tenor.com/view/bubu-dudu-sseeyall-gif-17506187133072395568">Bubu Dudu Sseeyall Sticker</a>from <a href="https://tenor.com/search/bubu+dudu-stickers">Bubu Dudu Stickers</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+        <h1> Please baby?? :(( </h1>
+       
+<div class="btn">
+		<a href="yes.html">Yes</a>
+		<a href="no5.html">No</a>
+
+</body>
